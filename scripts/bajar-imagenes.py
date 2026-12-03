@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Lee noticias.json, baja cada `imagen_origen` a img/<id>.jpg y deja `imagen`
-apuntando al archivo local. Se puede correr las veces que haga falta: salta las que
-ya están bajadas.
+"""Lee noticias.json, baja cada `imagen_origen` a img-original/<id>.jpg y deja
+`imagen` apuntando a /img/<id>.jpg, que es la versión con el virado cálido que arma
+scripts/virar.py (este script lo llama al final). Se puede correr las veces que
+haga falta: salta las que ya están bajadas.
 
 Las fotos quedan en JPEG progresivo de hasta 1400 px de ancho (no se agrandan las
 más chicas), y las que son más altas que 4:3 se recortan a 3:2. Entre descarga y descarga espera un poco, porque Wikimedia corta con
@@ -19,9 +20,12 @@ import urllib.request
 
 from PIL import Image
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import virar  # noqa: E402
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JSON = os.path.join(RAIZ, "noticias.json")
-IMG = os.path.join(RAIZ, "img")
+IMG = os.path.join(RAIZ, "img-original")
 ANCHO = 1400
 PAUSA = 2.0
 UA = "FUERO-site-builder/1.0 (https://fuero.com.ar)"
@@ -81,3 +85,4 @@ for n in data["notas"]:
         n.pop("imagen", None)
 
 json.dump(data, open(JSON, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+virar.main()

@@ -1,0 +1,10 @@
+# Lo que no se publica: fuentes del generador y archivos de trabajo.
+# El sitio servido es solo el HTML generado, img/, og/, assets/ y los feeds.
+scripts/
+plantillas/
+cuerpos/
+noticias.json
+img-original/
+.revision/
+.og-tmp/
+README.md

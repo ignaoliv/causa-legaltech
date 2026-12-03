@@ -11,10 +11,11 @@ todo el HTML a partir de dos fuentes de datos, y Vercel sirve los archivos.
 ```
 noticias.json        metadatos de cada nota (fuente, fecha, tema, imagen, slug)
 cuerpos/*.json       el artículo reescrito: título, sumario, cuerpo, FAQ, keywords
-img/                 fotos de las notas, ya comprimidas
+img-original/        fotos tal como se bajaron (no se publican)
+img/                 fotos con el virado cálido, las que sirve el sitio
 og/                  imagen social por nota y favicons
 plantillas/          la portada, con marcadores <!--FUERO:x--> que rellena el build
-scripts/             build.py, og.py, bajar-imagenes.py, indexnow.py
+scripts/             build.py, og.py, bajar-imagenes.py, virar.py, indexnow.py
 assets/pagina.css    estilos de notas, secciones y quiénes somos
 donna/               el sitio anterior, fuera del índice
 ```
@@ -59,6 +60,24 @@ python3 scripts/bajar-imagenes.py && python3 scripts/build.py && python3 scripts
 ```bash
 git add -A && git commit -m "Nota: ..." && git push && vercel --prod --yes && python3 scripts/indexnow.py
 ```
+
+## Fotos
+
+Todas las fotos llevan el mismo virado cálido, para que la portada no se vea fría ni
+despareja. `bajar-imagenes.py` guarda la original en `img-original/` y llama a
+`virar.py`, que escribe la versión virada en `img/`. Para cambiar la intensidad se
+tocan las constantes de `virar.py` (`PARADAS`, `MEZCLA`, `BALANCE`) y se corre:
+
+```bash
+python3 scripts/virar.py --todas && python3 scripts/build.py && python3 scripts/og.py --todas
+```
+
+Las fotos más altas que 4:3 se recortan a 3:2 corriendo el corte hacia arriba. Si el
+motivo está abajo (pasa con edificios fotografiados desde la vereda), hay que
+recortarla a mano desde la original.
+
+`.vercelignore` deja afuera del deploy los scripts, las plantillas, los cuerpos, los
+metadatos y las originales: el sitio publicado es solo lo generado.
 
 ## Reglas de escritura
 
