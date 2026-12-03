@@ -232,5 +232,98 @@
    "COPITEC nulidad"
   ],
   "palabras": 703
+ },
+ {
+  "id": "aaip-clausulas-modelo-convenio-108-transferencias",
+  "titulo": "La AAIP aprobó las cláusulas del Convenio 108 para transferir datos al exterior",
+  "bajada": "La Resolución 188/2026 aprobó los tres módulos de Cláusulas Contractuales Modelo del Consejo de Europa. Rige desde el 25 de noviembre y se usan sin aprobación previa de cada transferencia.",
+  "meta_description": "La Resolución 188/2026 de la AAIP aprobó las Cláusulas Contractuales Modelo del Convenio 108 para transferencias internacionales bajo la ley 25.326. Rige ya.",
+  "sumario": [
+   "La Resolución 188/2026 de la AAIP, firmada el 20 de noviembre y publicada el 25, aprobó las Cláusulas Contractuales Modelo del Comité Consultivo del Convenio 108 del Consejo de Europa.",
+   "Son tres módulos: responsable a responsable, responsable a encargado y encargado a encargado. Al estar aprobadas, se usan sin someter cada transferencia internacional a la Agencia.",
+   "Se suman a los modelos de la Disposición DNPDP 60/16 y a los de la Red Iberoamericana adoptados por la Resolución AAIP 198/2023, sin reemplazarlos. Rigen desde su publicación."
+  ],
+  "cuerpo_html": "<p>La Agencia de Acceso a la Información Pública aprobó las Cláusulas Contractuales Modelo del Convenio 108 del Consejo de Europa. La Resolución 188/2026, firmada el 20 de noviembre de 2026 y publicada en el Boletín Oficial el 25 de noviembre, suma una tercera herramienta para transferir datos personales desde la Argentina hacia países que no tienen un nivel de protección adecuado. Rige desde el día de su publicación.</p>\n\n<h2>Qué aprobó exactamente la Resolución 188/2026</h2>\n\n<p>El artículo 1 aprueba las cláusulas elaboradas por el Comité Consultivo del Convenio 108, que vienen en tres módulos: de responsable a responsable, de responsable a encargado y de encargado a encargado. El texto completo va como anexo de la resolución, identificado como IF-2026-58349866-APN-DNPDP#AAIP. El artículo 2 fija la vigencia desde la publicación en el Boletín Oficial. La firma es de Beatriz de Anchorena, directora de la Agencia.</p>\n\n<p>Los considerandos recuerdan que el Comité Consultivo publicó los tres módulos el 21 de octubre de 2024 y que la AAIP participó de su elaboración como miembro de ese comité. También aclaran que la Argentina ratificó el Convenio 108 y firmó el protocolo de enmienda conocido como Convenio 108+, que todavía no entró en vigor.</p>\n\n<h2>Por qué importa el artículo 12 de la ley 25.326</h2>\n\n<p>El artículo 12 de la ley 25.326 prohíbe, como regla, transferir datos personales a países u organismos internacionales que no ofrezcan niveles adecuados de protección. La excepción son las herramientas que habilita la autoridad: una decisión de adecuación sobre el país de destino o cláusulas contractuales aprobadas. Hasta ahora había dos juegos de cláusulas disponibles: los modelos de la Disposición DNPDP 60/16 y los de la Red Iberoamericana de Protección de Datos Personales, adoptados por la Resolución AAIP 198/2023. Las del Convenio 108 son la tercera opción y no reemplazan a ninguna de las dos anteriores.</p>\n\n<p>La ventaja práctica es la de siempre: al tratarse de cláusulas ya aprobadas, el contrato se firma y se usa sin someter cada transferencia a la aprobación previa de la Agencia.</p>\n\n<h2>Las obligaciones que trae el modelo europeo</h2>\n\n<p>Según el análisis que publicaron Emilio Beccar Varela, Florencia Rosati y Andrea Sánchez Vicentini, de Beccar Varela, las cláusulas reconocen a los titulares de los datos como terceros beneficiarios del contrato. El importador tiene que notificar los incidentes de seguridad al exportador, de ser posible dentro de las 72 horas. Y exigen una evaluación documentada de las leyes y las prácticas del país de destino, además de obligaciones específicas frente a los requerimientos de acceso de autoridades públicas.</p>\n\n<p>El texto no se puede modificar. Lo único que admite es completar los anexos y elegir entre las opciones que la propia cláusula prevé. Sí se puede incorporar a un contrato más amplio, por ejemplo un acuerdo de servicios o un addendum de tratamiento de datos.</p>\n\n<p>Los considerandos agregan un dato que vale para cualquier empresa con operación en Europa: el Comité Europeo de Protección de Datos reconoció el uso de estas cláusulas para transferencias ulteriores de datos que ya habían llegado al importador bajo las Cláusulas Contractuales Tipo de la Unión Europea.</p>\n\n<h2>Qué tiene que hacer el estudio o el abogado argentino</h2>\n\n<ul>\n<li>Revisar el inventario de transferencias internacionales del cliente y del propio estudio: proveedores de nube, CRM, herramientas de inteligencia artificial, casas matrices y centros de servicios compartidos.</li>\n<li>Para cada transferencia, identificar cuál de los tres caminos se está usando: Disposición DNPDP 60/16, Resolución AAIP 198/2023 o, ahora, las cláusulas del Convenio 108.</li>\n<li>Elegir el módulo correcto según los roles reales de las partes. Un error frecuente es firmar un modelo de responsable a responsable cuando el proveedor en realidad es un encargado.</li>\n<li>Armar y guardar la evaluación del país de destino. No alcanza con firmar: hay que poder mostrar el análisis si la Agencia lo pide.</li>\n<li>Ajustar los plazos de notificación de incidentes en los contratos con proveedores, para que el importador esté en condiciones de cumplir con las 72 horas.</li>\n<li>No tocar el texto de las cláusulas. Cualquier negociación va en el contrato marco, no en el modelo aprobado.</li>\n</ul>\n\n<p>Para los estudios que asesoran a empresas con matriz europea, las cláusulas del Convenio 108 son la opción más cómoda, porque hablan el mismo idioma que el régimen de la Unión Europea. Para el resto, la decisión sigue siendo contractual y conviene documentar por qué se eligió un modelo y no otro. En los dos casos, lo que cambió el 25 de noviembre es que hay una herramienta más, no que haya menos trabajo.</p>",
+  "faq": [
+   {
+    "p": "¿Qué aprobó la Resolución 188/2026 de la AAIP?",
+    "r": "Aprobó las Cláusulas Contractuales Modelo elaboradas por el Comité Consultivo del Convenio 108 del Consejo de Europa, en tres módulos según los roles de las partes. Sirven como base legal para transferir datos personales desde la Argentina a países sin nivel adecuado de protección, en los términos del artículo 12 de la ley 25.326."
+   },
+   {
+    "p": "¿Hace falta que la AAIP apruebe cada transferencia internacional de datos?",
+    "r": "No, si se usan cláusulas ya aprobadas por la Agencia. Al firmar uno de los modelos vigentes, sea el de la Disposición DNPDP 60/16, el de la Resolución AAIP 198/2023 o el del Convenio 108, la transferencia no necesita una aprobación previa caso por caso. Lo que sí hay que poder acreditar es el cumplimiento de las obligaciones del contrato."
+   },
+   {
+    "p": "¿Se pueden modificar las cláusulas del Convenio 108 al negociar un contrato?",
+    "r": "No. Según el análisis de Beccar Varela, el texto no puede alterarse: solo se completan los anexos y se eligen las opciones que la propia cláusula prevé. Sí está permitido incorporarlas dentro de un contrato más amplio, como un acuerdo de servicios, dejando el modelo aprobado intacto como anexo."
+   }
+  ],
+  "entidades": [
+   "Agencia de Acceso a la Información Pública",
+   "Resolución 188/2026",
+   "Convenio 108",
+   "Consejo de Europa",
+   "ley 25.326",
+   "Disposición DNPDP 60/16",
+   "Resolución AAIP 198/2023",
+   "Beatriz de Anchorena",
+   "Comité Europeo de Protección de Datos",
+   "Beccar Varela",
+   "ley 27.275"
+  ],
+  "keywords": [
+   "resolución 188/2026 AAIP",
+   "cláusulas contractuales modelo convenio 108",
+   "transferencia internacional de datos personales Argentina",
+   "artículo 12 ley 25.326",
+   "disposición 60/16 transferencia de datos",
+   "AAIP protección de datos 2026"
+  ],
+  "palabras": 746
+ },
+ {
+  "id": "bcra-a-8513-proveedores-no-financieros-de-credito",
+  "titulo": "El BCRA rehizo el registro de proveedores no financieros de crédito",
+  "bajada": "La Comunicación \"A\" 8513 subió el umbral de inscripción a 7.000.000 de UVA y regló la baja del registro. Los obligados tienen 90 días corridos desde que se habilite el aplicativo actualizado.",
+  "meta_description": "La Comunicación A 8513 del BCRA subió a 7.000.000 de UVA el umbral del registro de proveedores no financieros de crédito y regló las bajas y los plazos.",
+  "sumario": [
+   "La Comunicación \"A\" 8513 del BCRA, del 26 de noviembre de 2026, sustituye la Sección 1 del texto ordenado sobre Proveedores no Financieros de Crédito y rehace el régimen de inscripción.",
+   "El umbral de inscripción pasa al equivalente en pesos de 7.000.000 de UVA según el último balance anual, alcanza a mutuales y cooperativas y no se actualizaba desde 2020.",
+   "Los obligados tienen 90 días corridos desde que se habilite el aplicativo actualizado. El registro, a cargo de la SEFyC, cubrirá más del 95% del volumen de financiaciones informadas a la CENDEU."
+  ],
+  "cuerpo_html": "<p>El Banco Central rehizo el registro de proveedores no financieros de crédito. La Comunicación \"A\" 8513, del 26 de noviembre de 2026, sustituye la Sección 1 del texto ordenado sobre Proveedores no Financieros de Crédito y cambia el umbral que obliga a inscribirse, los requisitos de información y, con reglas escritas, el procedimiento de baja del registro.</p>\n\n<p>El umbral nuevo es el equivalente en pesos a 7.000.000 de Unidades de Valor Adquisitivo según el último balance anual, y se aplica a los proveedores que no están alcanzados por el régimen especial, mutuales y cooperativas incluidas. El Banco Central informó que el parámetro no se actualizaba desde 2020 y que el registro así definido va a cubrir más del 95% del volumen de las financiaciones informadas en la Central de Deudores, la CENDEU.</p>\n\n<h2>Quiénes quedan dentro y quiénes salen</h2>\n\n<p>El registro sigue incluyendo a las empresas no financieras emisoras de tarjetas de crédito y de compra, a los proveedores vinculados a entidades financieras y a las emisoras de financiaciones que no están comprendidas en la ley de tarjetas de crédito. La comunicación agrega una regla de permanencia que conviene anotar: en la revisión anual, el que queda por debajo del umbral pero en un nivel igual o superior al 90% sigue inscripto, y la baja recién procede si la situación se verifica de nuevo en la revisión siguiente. El que cae por debajo del 90% del umbral es dado de baja.</p>\n\n<p>El plazo es de 90 días corridos y no se cuenta desde el anuncio. Corre desde que esté disponible el aplicativo actualizado, tanto para los ya inscriptos que tienen que presentar documentación como para los que deban completar una solicitud nueva. El registro lo administra la Superintendencia de Entidades Financieras y Cambiarias.</p>\n\n<h2>La baja del registro, ahora reglada</h2>\n\n<p>La Comunicación \"A\" 8513 incorpora el punto 3.3 del texto ordenado, que ordena las dos formas de salir. La primera es a solicitud del sujeto inscripto, mediante un requerimiento expreso fundado en circunstancias objetivas que impliquen que dejó de estar alcanzado por el régimen, sujeto a la verificación previa del cumplimiento de los requisitos. La segunda es por disposición de la propia Superintendencia, entre otros casos cuando se produjeron cambios sustanciales en las condiciones tenidas en cuenta al momento de la inscripción o cuando se determina que las financiaciones otorgadas no encuadran en las definidas por el régimen.</p>\n\n<p>La norma también manda reflejar en el registro la suspensión parcial o total y la baja de la habilitación para prestar el servicio de aceptación de cobro con transferencia previsto en la Comunicación \"A\" 8406, mientras la restricción esté vigente.</p>\n\n<h2>Más información sobre accionistas y autoridades</h2>\n\n<p>El Banco Central sumó requisitos de información y antecedentes sobre los proveedores, sus accionistas, sus autoridades y sus administradores. Los cambios en esa composición se informan a la Superintendencia dentro de los 15 días hábiles de producidos, a través del aplicativo correspondiente. En materia de regímenes informativos, el texto ordenado pasa a exigir el cumplimiento del Régimen Informativo Contable Mensual en las secciones de Transparencia y de Reclamos, y de la sección de Financiamiento con tarjeta de crédito en el caso particular de las emisoras no financieras de tarjetas de crédito o de compra.</p>\n\n<p>Para dejar sin efecto las restricciones que el régimen prevé por incumplimientos informativos, hay que enviar la información pendiente de presentación a la fecha en que se pide la regularización. La implementación, según el Banco Central, va a ser gradual, con una transición a lo largo de 2027.</p>\n\n<h2>Qué tiene que hacer el estudio o el abogado argentino</h2>\n\n<ul>\n<li>Correr el número: con el umbral en 7.000.000 de UVA sobre el último balance anual, hay clientes que entran al registro por primera vez y otros que podrían salir. La cuenta se hace con el balance, no con el saldo del mes.</li>\n<li>Avisar a los clientes fintech, mutuales y cooperativas que los 90 días corridos arrancan con el aplicativo actualizado, y poner a alguien a controlar cuándo se habilita.</li>\n<li>Juntar desde ahora la documentación de accionistas, directores y administradores, que es la parte que siempre demora. Y fijar un procedimiento interno para informar los cambios dentro de los 15 días hábiles.</li>\n<li>Para los que prestan el servicio de aceptación de cobro con transferencia de la Comunicación \"A\" 8406, revisar que no haya restricciones vigentes, porque ahora se reflejan en el registro.</li>\n<li>Si un cliente quiere salir del régimen, preparar el pedido de baja con prueba de las circunstancias objetivas. Ya no es una nota: es un trámite con verificación previa.</li>\n<li>Revisar el estado de los regímenes informativos pendientes, que es la condición para levantar las restricciones previstas en el texto ordenado.</li>\n</ul>\n\n<p>El punto de fondo es de supervisión. Al subir el umbral y pedir más información, el Banco Central concentra el registro en los jugadores grandes y los mira más de cerca. Para un estudio que asesora crédito no bancario, eso significa menos clientes inscriptos y más carga por cada cliente que queda adentro.</p>",
+  "faq": [
+   {
+    "p": "¿Cuál es el nuevo umbral para inscribirse en el registro de proveedores no financieros de crédito?",
+    "r": "La Comunicación \"A\" 8513 del BCRA lo fijó en el equivalente en pesos a 7.000.000 de Unidades de Valor Adquisitivo, medido sobre el último balance anual. Alcanza a los proveedores que no están comprendidos en el régimen especial, incluidas las asociaciones mutuales y las cooperativas. El parámetro anterior no se modificaba desde 2020."
+   },
+   {
+    "p": "¿Desde cuándo corren los 90 días para presentar la documentación al BCRA?",
+    "r": "No desde el anuncio ni desde la fecha de la comunicación. El plazo de 90 días corridos empieza a contarse desde que esté disponible el aplicativo actualizado, tanto para los proveedores ya inscriptos que deben presentar documentación como para los que tengan que completar una solicitud de inscripción nueva."
+   },
+   {
+    "p": "¿Cómo se da de baja un proveedor no financiero de crédito del registro del BCRA?",
+    "r": "La Comunicación \"A\" 8513 incorporó el punto 3.3 del texto ordenado con dos vías. Una es a pedido del inscripto, con un requerimiento expreso fundado en circunstancias objetivas y sujeto a verificación previa. La otra es por disposición de la SEFyC, por ejemplo ante cambios sustanciales en las condiciones de la inscripción."
+   }
+  ],
+  "entidades": [
+   "Banco Central de la República Argentina",
+   "Comunicación \"A\" 8513",
+   "Comunicación \"A\" 8406",
+   "Superintendencia de Entidades Financieras y Cambiarias",
+   "CENDEU",
+   "Unidad de Valor Adquisitivo",
+   "Proveedores no Financieros de Crédito",
+   "Régimen Informativo Contable Mensual"
+  ],
+  "keywords": [
+   "comunicación A 8513 BCRA",
+   "registro proveedores no financieros de crédito",
+   "umbral 7 millones UVA BCRA",
+   "inscripción BCRA fintech préstamos",
+   "baja registro proveedores no financieros",
+   "CENDEU proveedores no financieros"
+  ],
+  "palabras": 828
  }
 ]
