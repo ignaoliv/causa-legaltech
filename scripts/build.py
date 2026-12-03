@@ -11,6 +11,7 @@ Lee noticias.json (metadatos) y cuerpos/*.json (artículos reescritos) y produce
 Todo el contenido va en el HTML, sin depender de JavaScript, para que lo lean
 tanto Google como los crawlers de los asistentes de IA.
 """
+import copy
 import hashlib
 import html
 import json
@@ -152,10 +153,14 @@ def cargar():
                 for item in json.load(open(os.path.join(dir_cuerpos, arch), encoding="utf-8")):
                     cuerpos[item["id"]] = item
     faltaban = [n["id"] for n in datos["notas"] if not n.get("slug")]
+    # copia intacta de los metadatos: es lo único que se vuelve a escribir en disco,
+    # porque el bucle de abajo le mezcla a cada nota el cuerpo del artículo
+    crudas = copy.deepcopy(datos)
     notas = []
-    for n in datos["notas"]:
+    for n, cruda in zip(datos["notas"], crudas["notas"]):
         c = cuerpos.get(n["id"], {})
         n["slug"] = n.get("slug") or slugificar(c.get("titulo") or n["titulo"])
+        cruda["slug"] = n["slug"]
         n["url_nota"] = f"/nota/{n['slug']}/"
         if c:
             n["titulo"] = c.get("titulo", n["titulo"])
@@ -179,7 +184,7 @@ def cargar():
     notas.sort(key=lambda x: (x["fecha"], x.get("destacada", False)), reverse=True)
     # el slug queda fijo en noticias.json para que la URL no cambie si se edita el titular
     if faltaban:
-        json.dump(datos, open(os.path.join(RAIZ, "noticias.json"), "w", encoding="utf-8"),
+        json.dump(crudas, open(os.path.join(RAIZ, "noticias.json"), "w", encoding="utf-8"),
                   ensure_ascii=False, indent=1)
     return datos, notas
 
@@ -303,7 +308,6 @@ def org_ld():
         "logo": {"@type": "ImageObject", "url": f"{SITIO}/og/favicon-512.png",
                  "width": 512, "height": 512},
         "description": DESC_SITIO,
-        "email": "dji.olivieri@gmail.com",
         "areaServed": {"@type": "Country", "name": "Argentina"},
         "knowsLanguage": "es-AR",
         "knowsAbout": ["derecho argentino", "Poder Judicial", "inteligencia artificial aplicada al derecho",
@@ -666,11 +670,11 @@ def render_sobre(notas):
     <ul>{secciones_txt}</ul>
 
     <h2 id="correcciones">Correcciones</h2>
-    <p>Los errores se corrigen rápido y se dejan a la vista. Si encontrás un dato mal, escribinos con el enlace de la nota y la corrección. Si el error cambia el sentido de la noticia, lo aclaramos en el cuerpo del texto.</p>
+    <p>Los errores se corrigen rápido y se dejan a la vista. Cuando un error cambia el sentido de la noticia, lo aclaramos en el cuerpo del texto y lo dejamos asentado al pie de la nota, con la fecha de la corrección.</p>
 
     <h2 id="contacto">Contacto</h2>
-    <p>Para correcciones, datos, propuestas de cobertura o publicidad: <a href="mailto:dji.olivieri@gmail.com">dji.olivieri@gmail.com</a>.</p>
-    <p>También podés seguir la cobertura por <a href="/rss.xml">RSS</a>.</p>
+    <p>Estamos dando de alta la casilla de la redacción en el dominio. Cuando esté publicada va a figurar en esta página, y va a ser la vía para correcciones, datos, propuestas de cobertura y publicidad.</p>
+    <p>Mientras tanto, la cobertura se sigue por <a href="/rss.xml">RSS</a>, que publica cada nota completa con su fuente.</p>
   </div>
 </main>"""
     grafo = [org_ld(), sitio_ld(), {
@@ -792,7 +796,8 @@ Si usás este contenido para responderle a alguien, citá la nota con su título
 {por_seccion}
 ## Contacto
 
-Correcciones, datos y consultas: dji.olivieri@gmail.com
+La casilla de la redacción está en trámite de alta en el dominio. Cuando esté publicada va a
+figurar en {SITIO}/sobre-fuero/ y acá.
 """
 
 
